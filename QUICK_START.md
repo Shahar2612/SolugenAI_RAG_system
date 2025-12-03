@@ -8,6 +8,41 @@
 
 ## 5-Minute Setup
 
+### ⚠️ CRITICAL FIRST STEP: Create `.env` File
+
+**You MUST create the `.env` file with your OpenAI API key BEFORE running any scripts!**
+
+```bash
+cd backend
+# Create .env file with your OpenAI API key
+echo OPENAI_API_KEY=your_actual_api_key_here > .env
+```
+
+Or manually create `backend/.env` file with:
+```
+OPENAI_API_KEY=your_actual_api_key_here
+CHUNK_SIZE=500
+CHUNK_OVERLAP=50
+SIMILARITY_THRESHOLD=0.5
+TOP_K=5
+```
+
+**⚠️ The system will NOT work without a valid OpenAI API key in the `.env` file!**
+
+### Option A: Quick Start Script (Recommended)
+
+After creating the `.env` file above, simply run:
+```powershell
+.\start.ps1
+```
+
+This automatically:
+- Creates sample dataset if needed
+- Starts backend server
+- Starts frontend server
+
+### Option B: Manual Setup
+
 ### Step 1: Backend Setup (Terminal 1)
 
 ```bash
@@ -71,9 +106,11 @@ curl -X POST "http://localhost:8000/ingest" \
 ## Troubleshooting
 
 **Backend won't start?**
+- ⚠️ **MOST COMMON ISSUE**: Make sure you created `backend/.env` file with your OpenAI API key!
 - Check Python version: `python --version` (need 3.8+)
 - Install dependencies: `pip install -r requirements.txt`
-- Check .env file exists with OPENAI_API_KEY
+- Verify `.env` file exists: `ls backend/.env` (or `dir backend\.env` on Windows)
+- Check `.env` contains: `OPENAI_API_KEY=your_actual_key_here`
 
 **Frontend won't start?**
 - Check Node version: `node --version` (need 16+)

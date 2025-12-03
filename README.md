@@ -38,16 +38,35 @@ A simple Retrieval-Augmented Generation (RAG) retrieval system that finds releva
 
 ### Quick Start (Recommended)
 
-**Using PowerShell script**
-```powershell
-.\start.ps1
-```
+**IMPORTANT: Before running the quick start, you MUST create the `.env` file with your OpenAI API key!**
+
+1. **Create `.env` file** in the `backend/` directory:
+   ```bash
+   cd backend
+   # Create .env file with your OpenAI API key
+   echo OPENAI_API_KEY=your_actual_api_key_here > .env
+   ```
+   Or manually create `backend/.env` with:
+   ```
+   OPENAI_API_KEY=your_actual_api_key_here
+   CHUNK_SIZE=500
+   CHUNK_OVERLAP=50
+   SIMILARITY_THRESHOLD=0.5
+   TOP_K=5
+   ```
+
+2. **Run the PowerShell script**:
+   ```powershell
+   .\start.ps1
+   ```
 
 This will automatically:
 - Create sample dataset if it doesn't exist
 - Start the backend server
 - Start the frontend server
 - Display all service URLs
+
+**Note:** The system will NOT work without a valid OpenAI API key in the `.env` file!
 
 ### Manual Setup
 
