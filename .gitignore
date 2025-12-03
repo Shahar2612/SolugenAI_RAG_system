@@ -48,4 +48,8 @@ data/*.csv
 data/*.json
 data/*.txt
 !data/.gitkeep
+# Include specific dataset files
+!data/Calories.csv
+!data/sample_qa.csv
+!data/sample_qa.json
 

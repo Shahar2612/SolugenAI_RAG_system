@@ -38,13 +38,7 @@ A simple Retrieval-Augmented Generation (RAG) retrieval system that finds releva
 
 ### Quick Start (Recommended)
 
-**Option 1: Using the start script (Windows)**
-```powershell
-# Run everything with one command
-.\start.bat
-```
-
-**Option 2: Using PowerShell script**
+**Using PowerShell script**
 ```powershell
 .\start.ps1
 ```

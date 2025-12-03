@@ -151,7 +151,7 @@ function App() {
                   type="text"
                   value={textColumn}
                   onChange={(e) => setTextColumn(e.target.value)}
-                  placeholder="answer, description, text, etc."
+                  placeholder="answer"
                   disabled={ingestLoading}
                 />
               </div>
